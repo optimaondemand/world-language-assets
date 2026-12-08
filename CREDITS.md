@@ -40,3 +40,17 @@ All public domain via Wikimedia Commons unless noted:
 - home-title.png: crown and Pillars of Hercules from the official coat of arms of Spain (Ley 33/1981), public domain; lettering IM Fell English (SIL OFL)
 - name-*.png: lettering UnifrakturCook (SIL OFL)
 - paper.jpg, artesonado.svg, azulejo.svg, campana.svg, santiago.svg: made for this course
+
+## media/spanish2 · Spanish 2 S2 "El cuaderno de viaje" home page (2026-12-07)
+
+All paintings public domain, via Wikimedia Commons; cropped to 4:3 for the module cards.
+- c1.jpg · José María Velasco, *El valle de México desde el cerro de Santa Isabel*, 1875 (File:José María Velasco - The Valley of Mexico from the Santa Isabel Mountain Range - Google Art Project.jpg)
+- c2.jpg · Francisco Oller, *Hacienda Aurora*, 1898–99 (File:Francisco Oller - Hacienda Aurora.jpg)
+- c3.jpg · Prilidiano Pueyrredón, *Un alto en el campo*, 1861 (File:Prilidiano Pueyrredon - Un alto en el campo - Google Art Project.jpg)
+- c4.jpg · Frederic Edwin Church, *The Falls of the Tequendama near Bogotá, New Granada*, 1854 (File:Frederic Edwin Church - The Falls of the Tequendama near Bogota, New Granada - Google Art Project.jpg)
+- c5.jpg · Frederick Catherwood, *Tulum*, lithograph, 1844 (File:TulumCatherwood1844.jpg)
+- c6.jpg · Johann Moritz Rugendas, *Huasos maulinos*, 1836 (File:Huasos Maulinos - Rugendas.jpg)
+- c7.jpg · Joaquín Sorolla, *Paseo a orillas del mar*, 1909 (File:Joaquín Sorolla y Bastida - Strolling along the Seashore - Google Art Project.jpg)
+- c8.jpg · Víctor Patricio de Landaluze, *El zapateo*, 19th century (File:Víctor Patrício de Landaluze - El zapateo.jpg)
+- c9.jpg · Friedrich Georg Weitsch, *Alexander von Humboldt and Aimé Bonpland at the foot of Chimborazo*, 1806 (File:Humboldt-Bonpland Chimborazo.jpg)
+- home-title.png · title lettering made for this course (Caveat and IM Fell English fonts, SIL Open Font License).
